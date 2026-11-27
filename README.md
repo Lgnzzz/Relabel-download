@@ -15,7 +15,7 @@
   <a href="https://github.com/Lgnzzz/Relabel-download/releases">Tutte le versioni</a>
 </p>
 
-<p align="center"><img src="screenshot.png" width="900" alt="Relabel in azione"></p>
+<p align="center"><img src="screenshot-2.png" width="900" alt="Relabel in azione"></p>
 
 ---
 
