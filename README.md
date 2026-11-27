@@ -15,9 +15,8 @@
   <a href="https://github.com/Lgnzzz/Relabel-download/releases">Tutte le versioni</a>
 </p>
 
-<!-- Aggiungi uno screenshot dell'app: carica screenshot.png nel repository e togli i simboli di commento qui sotto
+Aggiungi uno screenshot dell'app: carica screenshot.png nel repository e togli i simboli di commento qui sotto
 <p align="center"><img src="screenshot.png" width="900" alt="Relabel in azione"></p>
--->
 
 ---
 
