@@ -1,97 +1,89 @@
 <p align="center">
-  <img src="icon.png" width="96" alt="Icona di Relabel">
+  <img src="icon.png" width="96" alt="Relabel icon">
 </p>
 
 <h1 align="center">Relabel</h1>
 
 <p align="center">
-  <b>Rinomina centinaia di file in un colpo, vedendo il risultato prima di applicarlo.</b><br>
-  Pensato per chi lavora con illustrazioni e grafica: PSD, PNG, JPG, TIFF e qualsiasi altro file.
+  <b>Rename hundreds of files at once — and see the result before you apply it.</b><br>
+  Made for illustrators and designers: PSD, PNG, JPG, TIFF and any other file.
 </p>
 
 <p align="center">
-  <a href="https://github.com/Lgnzzz/Relabel-download/releases/latest/download/Relabel.exe"><b>⬇ Scarica Relabel.exe</b></a>
+  <a href="https://github.com/Lgnzzz/Relabel-download/releases/latest/download/Relabel.exe"><b>⬇ Download Relabel.exe</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/Lgnzzz/Relabel-download/releases">Tutte le versioni</a>
+  <a href="https://github.com/Lgnzzz/Relabel-download/releases">All versions</a>
+  &nbsp;·&nbsp;
+  <a href="README.it.md">🇮🇹 Italiano</a>
 </p>
 
-<p align="center"><img src="screenshot-2.png" width="900" alt="Relabel in azione"></p>
+<p align="center"><img src="screenshot-2.png" width="900" alt="Relabel in action"></p>
 
 ---
 
-## Perché Relabel
+## Why Relabel
 
-- **Anteprima in tempo reale.** Mentre scrivi vedi subito *nome attuale → nuovo nome* per ogni file.
-- **Nessun errore a sorpresa.** Nomi doppi, caratteri non ammessi da Windows o file già esistenti vengono segnalati in rosso, e finché non li correggi l'app non ti fa applicare.
-- **Annulla sempre.** Ctrl+Z riporta i file come prima, anche dopo aver chiuso l'app.
-- **Non perde file.** Se qualcosa va storto a metà, per esempio un PSD aperto in Photoshop, tutto torna com'era.
-- **Portatile.** Un solo file `.exe`: niente installazione e niente da scaricare a parte. Funziona anche da chiavetta.
+- **Live preview.** You see *current name → new name* for every file while you type.
+- **No surprises.** Duplicate names, characters Windows doesn't allow and files that already exist are flagged in red. Relabel won't let you apply until they're fixed.
+- **Always undoable.** Ctrl+Z puts your files back, even after closing the app.
+- **Never loses files.** If something goes wrong halfway (say, a PSD open in Photoshop), everything goes back as it was.
+- **Portable.** A single `.exe`: no installation, nothing else to download. Runs from a USB stick too.
+- **English and Italian**, switchable at any time.
 
-## Cosa sa fare
+## What it can do
 
-| Regola | Esempio |
+| Rule | Example |
 |---|---|
-| **Nuovo nome (modello)** | `Copertina_{n:2}` → `Copertina_01.psd`, `Copertina_02.psd`… |
-| **Trova e sostituisci** | `bozza` → `def`, anche con espressioni regolari |
-| **Prefisso / suffisso** | `{folder}_` → `Progetto Luna_tavola.psd` |
-| **Numerazione** | inizio, passo, cifre (`001`), prima o dopo il nome |
-| **Maiuscole / minuscole** | minuscolo, MAIUSCOLO, Title Case, snake_case, kebab-case; anche `.JPG → .jpg` |
-| **Pulizia** | toglie accenti (`è → e`), caratteri speciali e spazi doppi |
+| **New name (template)** | `Cover_{n:2}` → `Cover_01.psd`, `Cover_02.psd`… |
+| **Find and replace** | `draft` → `final`, regular expressions included |
+| **Prefix / suffix** | `{folder}_` → `Moon Project_plate.psd` |
+| **Numbering** | start, step, digits (`001`), before or after the name |
+| **Letter case** | lowercase, UPPERCASE, Title Case, snake_case, kebab-case — also `.JPG → .jpg` |
+| **Clean up** | removes accents (`è → e`), special characters and double spaces |
 
-Le regole si combinano e si applicano dall'alto in basso. Puoi salvarle come **preset** e riusarle con un clic.
+Rules can be combined and run from top to bottom. Save them as **presets** and reuse them in one click.
 
-### I token
+### Tokens
 
-Nel *modello* e nel *prefisso/suffisso* il testo normale resta uguale, mentre le parti tra `{ }` cambiano per ogni file. Non serve ricordarle: ci sono i pulsanti che le inseriscono.
+In *New name* and *Prefix / suffix*, plain text stays the same and the parts in `{ }` change for each file. No need to remember them: buttons under the field insert them at the cursor.
 
-| Token | Diventa |
+| Token | Becomes |
 |---|---|
-| `{name}` | il nome originale del file |
-| `{n:3}` | un numero progressivo: `001, 002, 003…` (`{n}` → `1, 2, 3…`) |
-| `{date}` | la data di modifica: `2026-11-27` |
-| `{folder}` | il nome della cartella del file |
-| `{ext}` | l'estensione, senza punto: `psd` |
+| `{name}` | the file's original name |
+| `{n:3}` | a running number: `001, 002, 003…` (`{n}` → `1, 2, 3…`) |
+| `{date}` | the last modified date: `2026-11-27` |
+| `{folder}` | the name of the file's folder |
+| `{ext}` | the extension, without the dot: `psd` |
 
-### Impara da un esempio
+### Learn from example
 
-Hai già una cartella con i file nominati bene? Indicala come riferimento: Relabel dà ai nuovi file gli stessi nomi, abbinandoli in ordine. In alternativa capisce lo schema da sola, per esempio `tavola_###`, e **continua la numerazione** da dove eri rimasto. Prima di applicare ti mostra sempre cosa ha capito.
+Already have a folder of well-named files? Use it as a reference: Relabel gives your new files the same names, matching them in order. It can also figure out the pattern itself (like `plate_###`) and **continue the numbering** where you left off. It always shows you what it understood before applying anything.
 
-### Altro
+### And also
 
-- Ordina i file per nome (con `tav2` prima di `tav10`), data, dimensione, oppure trascinandoli a mano.
-- Rinomina sul posto oppure **copia** i file con i nuovi nomi in un'altra cartella.
-- Tema chiaro, scuro o automatico, e supporto al contrasto elevato di Windows.
-- Si usa tutto anche da tastiera.
+- Sort files by name (with `plate2` before `plate10`), date, size, or by dragging them by hand.
+- Rename in place, or **copy** the files with their new names to another folder.
+- Light, dark or automatic theme, plus support for Windows high contrast.
+- Fully usable from the keyboard.
 
-## Come si usa
+## How to use it
 
-1. **Scarica** `Relabel.exe` e avvialo.
-2. **Trascina** file o cartelle nella finestra.
-3. **Aggiungi una regola** dal pannello a sinistra e guarda l'anteprima.
-4. Premi **Applica**. Se cambi idea: **Ctrl+Z**.
+1. **Download** `Relabel.exe` and run it.
+2. **Drag** files or folders into the window.
+3. **Add a rule** from the left panel and watch the preview.
+4. Press **Apply**. Changed your mind? **Ctrl+Z**.
 
-## Requisiti
+Language and theme are at the bottom right.
 
-Windows 10 o 11, a 64 bit. Non serve installare nient'altro.
+## Requirements
 
-> **Al primo avvio** Windows potrebbe mostrare *«PC protetto da Windows»*, perché l'app non è firmata digitalmente.
-> Clicca **Ulteriori informazioni → Esegui comunque**.
+Windows 10 or 11, 64-bit. Nothing else to install.
+
+> **On first launch** Windows may show *"Windows protected your PC"*, because the app isn't digitally signed.
+> Click **More info → Run anyway**.
 
 ## Privacy
 
-Relabel lavora solo sul tuo computer: non si collega a internet e non raccoglie dati.
-Preset, impostazioni e storico degli annullamenti restano in `%AppData%\Relabel`.
-Per tenerli accanto all'exe, per esempio su una chiavetta, crea un file vuoto `portable.txt` nella stessa cartella.
-
----
-
-<details>
-<summary><b>English</b></summary>
-
-**Relabel** is a batch file renamer for Windows 10/11, made with illustrators and designers in mind.
-Live preview, conflict detection (duplicates, invalid Windows names, existing files), safe two-phase renaming with full rollback, persistent undo, presets, tokens (`{name}`, `{n:3}`, `{date}`, `{folder}`, `{ext}`) and a *learn from example* mode that copies names from a reference folder or continues an existing numbering scheme.
-
-Single portable `.exe`, no installation. The interface is in Italian.
-[Download Relabel.exe](https://github.com/Lgnzzz/Relabel-download/releases/latest/download/Relabel.exe)
-
-</details>
+Relabel works only on your computer: it never connects to the internet and collects no data.
+Presets, settings and undo history are stored in `%AppData%\Relabel`.
+To keep them next to the exe instead (handy on a USB stick), create an empty `portable.txt` file in the same folder.
